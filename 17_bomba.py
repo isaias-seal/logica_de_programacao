@@ -1,6 +1,6 @@
 # Biblioteca
 import os
-import tokenize
+import time
 
 
 #Tratamento de exceção
@@ -11,8 +11,8 @@ try:
     while n > 0:
         os. system("cls")
         print(f"{n}...")
-        n >= 1
-        time.sleep(1)
+        n -= 1
+    time.sleep(1)
     print("Boom!!!💣")
 except Exception as e:
     print(f"Não foi possível iniciar o contador. {e}.")
