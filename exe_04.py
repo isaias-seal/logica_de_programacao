@@ -2,15 +2,29 @@
 # crie um programa em que usuário monta uma lista de nomes de 
 # pessoas, e o programa exibe alista em ordem alfbetica.
 
+import os
+
+
 nomes = []
 
+os.system('cls')
 while True:
-    nome = input("Digite um nome:(ou fim para encerrar):")
-    if nome.lower() == "fim":
-        break
-    nomes.append(nome)
-
-nomes.sort()
-print("Lista em orde alfabética:")
-for nome in nomes:
-    print(nome)
+    print("1 - Inserir nome e exibir lista")
+    print("2 - Sair")
+    opcao = input("Opção desejada:").strip()
+    os.system("cls")
+    match opcao:
+        case "1":
+         novo_nome = input("Informe o novo nome:").strip().title()
+         nomes.append(novo_nome)
+         os.system("cls")
+         print("Novo nome cadastrado com sucesso")
+         nomes.sort()
+         for nome in nomes:
+           print(nome)
+         continue
+        case "2":
+         break
+        case _:
+         print("Opção invalida")
+         continue 
